@@ -23,7 +23,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 TILE_URL = "https://tile.openstreetmap.de/{z}/{x}/{y}.png"
-UA = "YeLuZi/0.9 (personal offline map pack; non-commercial)"
+UA = "Yeluzi/0.9 (personal offline map pack; non-commercial)"
 WORKERS = 10
 
 

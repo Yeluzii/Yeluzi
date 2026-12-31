@@ -16,7 +16,7 @@ import java.util.concurrent.Executors
  */
 object TerrainDownloader {
     private const val URL_TEMPLATE = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
-    private const val UA = "OfflineNav/0.4 (Android; personal terrain data download)"
+    private const val UA = "Yeluzi/0.9 (Android; personal terrain data download)"
     private const val WORKERS = 6
     private const val INFLIGHT = 24
 

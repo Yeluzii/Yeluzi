@@ -1,4 +1,4 @@
-# 野路子（YeLuzi）
+# Yeluzi
 
 > 路子就野，不改了。
 
@@ -26,7 +26,7 @@
 
 | 文件 | 说明 |
 |---|---|
-| `野路子-v0.9.1-debug.apk` | 调试签名安装包（约 5.5 MB），可直接安装或覆盖旧版；包名 `com.ychen.offlinenav` |
+| `Yeluzi-v0.9.2-debug.apk` | 调试签名安装包（约 5.5 MB），可直接安装或覆盖旧版；包名 `com.ychen.offlinenav` |
 | `samples/示例台站-带图标.kmz` | 带图片标注的 KMZ 示例（点/线/面 + StyleMap） |
 | `samples/示例台站.kml` | 纯 KML 示例（3 个点位 + 1 条巡检路线） |
 
@@ -34,12 +34,12 @@
 
 ## 快速上手
 
-1. 安装 APK，首次打开允许定位（建议同时允许通知与后台运行，否则息屏后定位会被系统限制；vivo/OriginOS 还需：设置 → 电池 → 后台高耗电 → 允许「野路子」；i管家 → 权限管理 → 自启动 → 允许）。
+1. 安装 APK，首次打开允许定位（建议同时允许通知与后台运行，否则息屏后定位会被系统限制；vivo/OriginOS 还需：设置 → 电池 → 后台高耗电 → 允许「Yeluzi」；i管家 → 权限管理 → 自启动 → 允许）。
 2. `地图` → 顶部「从文件导入 .mbtiles」选离线底图，或 ② 搜地名下载（南京有预设）；回到地图即用。
 3. `导入KML` 选 KMZ/KML（KML 里的图片标注会离线显示）。
 4. `我的位置` 定位一次（只跳一次，不锁定）；需要持续跟随时再开 `居中锁定` / `向上锁定`。
 5. `开始导航（测试）`：蓝点带朝向、目标虚线 + 方向箭头、已走轨迹红线带箭头、语音播报；`3D` 切换倾斜视角（长按 `3D` 进 DEM 3D 地形浏览）。
-6. `● 开始录制（测试）` → 暂停/继续 → 长按 `长按结束` 保存 → 播放（多倍速、2D/3D）→ 导出视频（自动存到相册 `Movies/野路子`）。
+6. `● 开始录制（测试）` → 暂停/继续 → 长按 `长按结束` 保存 → 播放（多倍速、2D/3D）→ 导出视频（自动存到相册 `Movies/Yeluzi`）。
 7. `图层`、`轨迹` 管理已导入的图层与录制的轨迹；`夜间/白天` 一键切换主题与地图配色。
 
 ### 界面按钮速查
@@ -102,7 +102,7 @@ scripts/
   make_mbtiles.py                  # 桌面端抓瓦片生成 MBTiles（支持多区域多级别）
   make_sample_kmz.py               # 生成带图标的示例 KMZ
 samples/                           # 示例 KML / KMZ
-README.md / CHANGELOG.md / LICENSE / .gitignore
+README.md / CHANGELOG.md / LICENSE / NOTICE / .gitignore
 ```
 
 ## 数据存储
@@ -138,7 +138,7 @@ README.md / CHANGELOG.md / LICENSE / .gitignore
 - MBTiles 只支持栅格 PNG/JPG；单包瓦片数上限 20000；一次只跑一个下载任务，离开地图页会取消下载。
 - 室内 / 高楼间 GNSS 漂移大，到达半径 25 米；卫星构成显示依赖机型上报（模拟器测试源不上报 `usedInFix`）。
 - 高德 / 百度底图（GCJ-02 / BD-09 偏移约 500 m）与需要 Key 的服务未收录。
-- 验证范围：Android 12 模拟器（320×640）上完成 v0.2.0~v0.9.1 的功能走查；真机 GPS 精度、语音播报、vivo 画中画 / 系统小窗实际观感、SAF 文件选择器导入仍待真机确认。
+- 验证范围：Android 12 模拟器（320×640）上完成 v0.2.0~v0.9.2 的功能走查；真机 GPS 精度、语音播报、vivo 画中画 / 系统小窗实际观感、SAF 文件选择器导入仍待真机确认。
 
 ## 参与贡献
 
@@ -148,7 +148,7 @@ README.md / CHANGELOG.md / LICENSE / .gitignore
 
 ## 开源协议
 
-- 本项目源码采用 **Apache License 2.0**（见 [LICENSE](LICENSE)），Copyright 2026 野路子 (YeLuZi) contributors。
+- 本项目源码采用 **Apache License 2.0**（见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)），Copyright 2026 Yeluzi。
 - 可自由使用、修改、商用与再分发（包括闭源），需保留版权与许可声明、在修改过的文件中注明已修改、附上原始 `NOTICE`（如有）；贡献者授予明确的专利许可，同时不授予商标使用权。
 - 第三方组件与数据遵循各自许可：osmdroid（Apache-2.0）、OpenStreetMap 数据（ODbL，需署名 © OpenStreetMap contributors）、Esri 影像 / 地图（Esri 及数据提供方）、Photon / Nominatim、AWS Terrain Tiles（Mapzen / AWS Open Data）。
 - 使用本项目下载或分发的底图、地图数据时，请保留相应署名与许可要求，不要用于商业转售。
@@ -163,4 +163,4 @@ README.md / CHANGELOG.md / LICENSE / .gitignore
 
 ---
 
-变更记录见 [CHANGELOG.md](CHANGELOG.md)（v0.1.0 → v0.9.1）。
+变更记录见 [CHANGELOG.md](CHANGELOG.md)（v0.1.0 → v0.9.2）。

@@ -607,7 +607,7 @@ object TrackVideoExporter {
             textPaint.typeface = normal
             textPaint.textSize = 21f
             textPaint.color = 0xFF8FB3C9.toInt()
-            c.drawText("野路子 · 轨迹回放", 40f, 112f, textPaint)
+            c.drawText("Yeluzi · 轨迹回放", 40f, 112f, textPaint)
 
             textPaint.typeface = bold
             textPaint.textSize = 32f
@@ -733,7 +733,7 @@ object TrackVideoExporter {
             textPaint.typeface = normal
             textPaint.textSize = 20f
             textPaint.color = 0xFFA9C4D6.toInt()
-            c.drawText("野路子 · 轨迹回放", chartLeft, 1238f, textPaint)
+            c.drawText("Yeluzi · 轨迹回放", chartLeft, 1238f, textPaint)
             textPaint.textAlign = Paint.Align.RIGHT
             c.drawText(
                 "已走 ${Fmt.distance(sample.distM)} / ${Fmt.distance(track.distanceM)}",

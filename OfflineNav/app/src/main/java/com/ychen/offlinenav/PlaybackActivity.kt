@@ -516,7 +516,7 @@ class PlaybackActivity : AppCompatActivity() {
         }.start()
     }
 
-    /** Android 10+ 把视频复制进系统相册（Movies/野路子），无需存储权限。 */
+    /** Android 10+ 把视频复制进系统相册（Movies/Yeluzi），无需存储权限。 */
     private fun saveToGallery(file: File): Uri? {
         if (Build.VERSION.SDK_INT < 29) return null
         return try {
@@ -524,7 +524,7 @@ class PlaybackActivity : AppCompatActivity() {
             val values = ContentValues().apply {
                 put(MediaStore.Video.Media.DISPLAY_NAME, file.name)
                 put(MediaStore.Video.Media.MIME_TYPE, "video/mp4")
-                put(MediaStore.Video.Media.RELATIVE_PATH, Environment.DIRECTORY_MOVIES + "/野路子")
+                put(MediaStore.Video.Media.RELATIVE_PATH, Environment.DIRECTORY_MOVIES + "/Yeluzi")
                 put(MediaStore.Video.Media.IS_PENDING, 1)
             }
             val uri = resolver.insert(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, values) ?: return null
@@ -545,7 +545,7 @@ class PlaybackActivity : AppCompatActivity() {
         sb.append("文件：").append(file.absolutePath)
         sb.append("\n大小：").append(String.format(Locale.US, "%.1f MB", file.length() / 1048576.0))
         sb.append("\n封面图：").append(file.nameWithoutExtension + "_cover.jpg")
-        if (galleryUri != null) sb.append("\n已同时保存到相册：Movies/野路子")
+        if (galleryUri != null) sb.append("\n已同时保存到相册：Movies/Yeluzi")
         AlertDialog.Builder(this)
             .setTitle("视频已导出")
             .setMessage(sb.toString())

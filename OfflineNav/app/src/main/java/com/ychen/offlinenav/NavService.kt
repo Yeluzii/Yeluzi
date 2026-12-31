@@ -138,7 +138,7 @@ class NavService : Service() {
         }
 
         val notification = NotificationCompat.Builder(this, CHANNEL)
-            .setContentTitle("野路子运行中")
+            .setContentTitle("Yeluzi 运行中")
             .setContentText("正在使用北斗/GPS 卫星定位（无需网络）")
             .setSmallIcon(android.R.drawable.ic_menu_mylocation)
             .setOngoing(true)

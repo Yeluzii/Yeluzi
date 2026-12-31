@@ -25,7 +25,7 @@ import java.util.concurrent.TimeUnit
 object PlaceSearch {
     data class Result(val name: String, val detail: String, val region: MapDownloader.Region)
 
-    private const val UA = "OfflineNav/0.7 (Android; personal offline map download)"
+    private const val UA = "Yeluzi/0.9 (Android; personal offline map download)"
 
     private val cache = object : LinkedHashMap<String, Result>(24, 0.75f, true) {
         override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, Result>?): Boolean = size > 24

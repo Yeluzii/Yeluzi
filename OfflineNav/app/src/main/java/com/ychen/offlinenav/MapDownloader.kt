@@ -68,7 +68,7 @@ object MapDownloader {
         Region("南京核心", 118.72, 31.98, 118.93, 32.15)
     )
 
-    private const val UA = "YeLuZi/0.7 (Android; personal offline map download)"
+    private const val UA = "Yeluzi/0.9 (Android; personal offline map download)"
     private const val WORKERS = 6
     private const val INFLIGHT = 24
 
