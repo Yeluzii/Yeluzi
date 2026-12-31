@@ -12,8 +12,8 @@ android {
         minSdk = 26
         // 目标 33：避开 Android 14 对 registerReceiver 的强制 flag 校验（osmdroid 内部仍是旧写法）
         targetSdk = 33
-        versionCode = 11
-        versionName = "0.9.2"
+        versionCode = 12
+        versionName = "0.9.3"
     }
 
     buildTypes {

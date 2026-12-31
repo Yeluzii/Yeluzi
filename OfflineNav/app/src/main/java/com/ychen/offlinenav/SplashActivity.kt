@@ -35,7 +35,7 @@ import kotlin.random.Random
 /**
  * 开屏页：
  *  - 从 3 张海报里随机挑一张（不与上一次重复），Ken Burns 缓慢推近 + 水波纹涟漪动效
- *  - 配文「Yeluzi / 路子就野，不改了」淡入上浮
+ *  - 配文「野路子 / 路子就野，不改了」淡入上浮
  *  - 底部进度条在后台做启动初始化（旧数据迁移、清理临时文件、预读离线包），走完自动进主页
  *  - 右上角「跳过」按钮可随时进入；有进度条时不再显示 3 秒倒计时数字
  */
@@ -116,7 +116,7 @@ class SplashActivity : AppCompatActivity() {
             translationY = dp(24).toFloat()
         }
         val title = TextView(this).apply {
-            text = "Yeluzi"
+            text = "野路子"
             textSize = 46f
             setTextColor(Color.WHITE)
             typeface = Typeface.DEFAULT_BOLD
