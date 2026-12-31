@@ -4,7 +4,7 @@
 
 一个**离线优先**的安卓导航 App：导入 KML/KMZ 点位与路线，配上离线 MBTiles 底图，在没网的山野里也能定位、指路、记录轨迹。原生 Kotlin + osmdroid，不依赖 Google 服务，安装包约 5.5 MB。
 
-![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-blue.svg)
+![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white) ![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)
 
 ## 写在前面
 
@@ -148,7 +148,8 @@ README.md / CHANGELOG.md / LICENSE / .gitignore
 
 ## 开源协议
 
-- 本项目源码采用 **MIT License**（见 [LICENSE](LICENSE)）。
+- 本项目源码采用 **Apache License 2.0**（见 [LICENSE](LICENSE)），Copyright 2026 野路子 (YeLuZi) contributors。
+- 可自由使用、修改、商用与再分发（包括闭源），需保留版权与许可声明、在修改过的文件中注明已修改、附上原始 `NOTICE`（如有）；贡献者授予明确的专利许可，同时不授予商标使用权。
 - 第三方组件与数据遵循各自许可：osmdroid（Apache-2.0）、OpenStreetMap 数据（ODbL，需署名 © OpenStreetMap contributors）、Esri 影像 / 地图（Esri 及数据提供方）、Photon / Nominatim、AWS Terrain Tiles（Mapzen / AWS Open Data）。
 - 使用本项目下载或分发的底图、地图数据时，请保留相应署名与许可要求，不要用于商业转售。
 

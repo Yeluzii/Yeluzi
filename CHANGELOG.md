@@ -7,6 +7,7 @@
 - 修复：轨迹视频保存到系统相册的目录仍为旧品牌名 `Movies/离线导航`，统一为 `Movies/野路子`（与导出完成提示、README 一致）。
 - 仓库整理：新增 `README.md` / `CHANGELOG.md` / `LICENSE` / `.gitignore`，并补齐 Gradle Wrapper（`OfflineNav/gradlew`，Gradle 8.9），克隆后可直接 `./gradlew assembleDebug`，不再依赖本机 Gradle 路径。
 - 辅助脚本与示例归位到 `scripts/`、`samples/`；`scripts/make_mbtiles.py` 的 User-Agent 更新为 `YeLuZi/0.9`。
+- 开源协议采用 Apache License 2.0（含明确专利授权、商标条款与修改声明要求）。
 
 ## v0.9.0 定位提速（北斗/GPS + 网络粗定位兜底）与搜星状态显示
 
