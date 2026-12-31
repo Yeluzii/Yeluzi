@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>示例台站</name>
+    <Placemark>
+      <name>NJ-001 南京基准台</name>
+      <description>海拔 42m，运行正常</description>
+      <Point><coordinates>118.7969,32.0603,42</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>NJ-002 栖霞台</name>
+      <description>测试点</description>
+      <Point><coordinates>118.9093,32.1182,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>NJ-003 江宁台</name>
+      <description>测试点</description>
+      <Point><coordinates>118.8500,31.9530,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>巡检路线</name>
+      <LineString>
+        <coordinates>118.7969,32.0603,0 118.8500,31.9530,0 118.9093,32.1182,0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

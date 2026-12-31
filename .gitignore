@@ -1,0 +1,39 @@
+# --- 本地工具链与大文件（不进仓库）---
+/android-sdk/
+/tools/
+/.workbuddy/
+
+# --- 发布包与离线数据（体积大、可重新生成；放到 Release 或本地）---
+*.apk
+*.aab
+*.mbtiles
+*.mbtiles-journal
+*.mbtiles.tmp*
+
+# --- Android / Gradle 构建产物 ---
+OfflineNav/.gradle/
+OfflineNav/.kotlin/
+OfflineNav/build/
+OfflineNav/app/build/
+OfflineNav/local.properties
+OfflineNav/.idea/
+OfflineNav/*.iml
+OfflineNav/app/*.iml
+
+# --- 签名与密钥：绝对不要提交 ---
+*.jks
+*.keystore
+*.p12
+keystore.properties
+signing.properties
+*.pem
+
+# --- 系统与编辑器 ---
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+*.swp
+*.log
+*.hprof
+capture/

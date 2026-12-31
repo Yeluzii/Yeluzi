@@ -1,0 +1,28 @@
+# 若以 OfflineNav 作为仓库根目录，使用本文件；若以整个工作区为仓库根，根目录的 .gitignore 已覆盖
+
+# 构建产物
+.gradle/
+.kotlin/
+build/
+app/build/
+capture/
+*.hprof
+
+# 本机 SDK 路径
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.swp
+
+# 签名与密钥：绝对不要提交
+*.jks
+*.keystore
+*.p12
+keystore.properties
+signing.properties
+
+# 系统文件
+.DS_Store
+Thumbs.db
